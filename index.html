@@ -5,222 +5,318 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#10091c">
-  <title>Lunar Shop | Sua loja gamer</title>
+  <title>Lunar Shop — Loja Gamer</title>
+  <meta name="description" content="Encontre produtos digitais na Lunar Shop.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<div class="announcement">
-  ✦ BEM-VINDO À LUNAR SHOP ✦
+<div class="topbar">
+  <span>☾</span> BEM-VINDO À LUNAR SHOP
+  <span>✦</span> SUA LOJA GAMER
 </div>
 
 <header class="header">
-  <a href="#inicio" class="logo">☾ LUNAR<span>SHOP</span></a>
+  <button class="icon-btn mobile-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
 
-  <button class="mobile-menu" id="mobileMenu">☰</button>
+  <a href="#inicio" class="logo">
+    <span class="logo-symbol">☾</span>
+    <span>LUNAR<small>SHOP</small></span>
+  </a>
 
-  <nav id="nav">
-    <a href="#inicio">Início</a>
+  <nav class="main-nav" id="mainNav">
+    <a class="selected" href="#inicio">Início</a>
+    <a href="#catalogo">Produtos</a>
     <a href="#contas">Contas</a>
     <a href="#gamepasses">Gamepasses</a>
-    <a href="#itens">Itens</a>
-    <a href="#avaliacoes">Avaliações</a>
+    <a href="#ofertas">Ofertas</a>
   </nav>
 
   <div class="header-actions">
-    <button id="cartOpen">🛒 <span id="cartCount">0</span></button>
-    <a class="discord" href="https://discord.gg/27TUmUsZR" target="_blank">Discord ↗</a>
+    <button class="icon-btn" id="searchToggle" aria-label="Pesquisar">⌕</button>
+    <button class="icon-btn" id="favoritesToggle" aria-label="Favoritos">♡</button>
+    <button class="icon-btn cart-button" id="cartToggle" aria-label="Carrinho">
+      🛒 <span id="cartCount">0</span>
+    </button>
+    <a class="discord-button" href="https://discord.gg/27TUmUsZR" target="_blank" rel="noopener">Discord ↗</a>
   </div>
 </header>
 
-<main>
-
-<section class="hero" id="inicio">
-  <div class="hero-content reveal">
-    <span class="eyebrow">✦ SEU UNIVERSO GAMER</span>
-
-    <h1>Seu próximo nível começa <em>aqui.</em></h1>
-
-    <p>
-      Descubra produtos digitais, encontre novidades
-      e aproveite uma experiência especial na Lunar Shop.
-    </p>
-
-    <div class="hero-buttons">
-      <a href="#catalogo" class="primary">Explorar catálogo →</a>
-      <a href="https://discord.gg/27TUmUsZR" class="secondary" target="_blank">Nossa comunidade</a>
-    </div>
-
-    <div class="hero-note">✧ Catálogo organizado • Atendimento pelo Discord</div>
-  </div>
-
-  <div class="planet-area">
-    <div class="orbit orbit-one"></div>
-    <div class="orbit orbit-two"></div>
-    <div class="planet">☾</div>
-    <span class="star">✦</span>
-  </div>
-</section>
-
-<div class="ticker">
-  ROBLOX ✦ GAMEPASSES ✦ CONTAS ✦ ITENS DIGITAIS ✦ LUNAR SHOP ✦
+<div class="search-bar" id="searchBar">
+  <input id="searchInput" type="search" placeholder="Pesquise por produtos...">
+  <button id="searchClose">✕</button>
 </div>
 
-<section class="catalog section" id="catalogo">
-  <div class="section-heading reveal">
-    <div>
-      <span class="eyebrow">EXPLORE NOSSO UNIVERSO</span>
-      <h2>Nosso <em>catálogo</em></h2>
+<div class="layout">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-title">MENU PRINCIPAL</div>
+    <a class="side-link active" href="#inicio"><span>⌂</span> Início</a>
+    <a class="side-link" href="#catalogo"><span>▦</span> Catálogo</a>
+    <a class="side-link" href="#ofertas"><span>✧</span> Ofertas</a>
+
+    <div class="sidebar-title">MINHA CONTA</div>
+    <button class="side-link" id="profileButton"><span>♙</span> Meu perfil</button>
+    <button class="side-link" id="sidebarFavorites"><span>♡</span> Favoritos</button>
+    <button class="side-link" id="sidebarCart"><span>🛒</span> Carrinho</button>
+
+    <div class="sidebar-title">COMUNIDADE</div>
+    <a class="side-link" href="https://discord.gg/27TUmUsZR" target="_blank"><span>◉</span> Discord</a>
+    <a class="side-link" href="#avaliacoes"><span>☆</span> Avaliações</a>
+
+    <div class="sidebar-help">
+      <span>☾</span>
+      <strong>Precisa de ajuda?</strong>
+      <p>Entre em contato com nosso atendimento.</p>
+      <a href="https://discord.gg/27TUmUsZR" target="_blank">Falar com suporte ↗</a>
     </div>
+  </aside>
 
-    <input type="search" id="searchInput" placeholder="⌕ Pesquisar produto...">
-  </div>
+  <main class="main-content" id="inicio">
 
-  <div class="filters">
-    <button class="active" data-filter="todos">Todos</button>
-    <button data-filter="contas">Contas</button>
-    <button data-filter="gamepasses">Gamepasses</button>
-    <button data-filter="itens">Itens</button>
-  </div>
-
-  <div class="products" id="productGrid">
-
-    <article class="product reveal" data-category="contas">
-      <div class="product-image image-one">
-        <span class="tag">DESTAQUE</span>
-        <b>✧</b>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="hero-label">✦ SEU UNIVERSO GAMER</span>
+        <h1>Explore um universo de <em>possibilidades.</em></h1>
+        <p>Encontre seus produtos favoritos e descubra novidades na Lunar Shop.</p>
+        <div class="hero-actions">
+          <a href="#catalogo" class="button-primary">Explorar produtos <span>→</span></a>
+          <a href="https://discord.gg/27TUmUsZR" target="_blank" class="button-outline">Conhecer a loja</a>
+        </div>
+        <div class="hero-trust">✦ Catálogo organizado <i></i> Atendimento pelo Discord</div>
       </div>
-      <div class="product-info">
-        <small>CONTAS</small>
-        <h3>Conta Aventura</h3>
-        <p>Descrição do produto disponível na loja.</p>
-        <div class="product-bottom">
-          <strong>Consultar preço</strong>
-          <button class="add-cart" data-name="Conta Aventura">+</button>
+
+      <div class="hero-art">
+        <div class="hero-glow"></div>
+        <div class="moon-orbit"></div>
+        <div class="moon">☾</div>
+        <span class="floating-star star-a">✦</span>
+        <span class="floating-star star-b">✧</span>
+        <span class="floating-star star-c">·</span>
+      </div>
+    </section>
+
+    <section class="category-section">
+      <div class="section-top">
+        <div>
+          <span class="section-label">NAVEGUE PELA LOJA</span>
+          <h2>Explore categorias</h2>
         </div>
       </div>
-    </article>
 
-    <article class="product reveal" data-category="gamepasses">
-      <div class="product-image image-two">
-        <span class="tag">POPULAR</span>
-        <b>◇</b>
+      <div class="category-grid">
+        <button class="category-card" data-category="contas">
+          <span class="category-icon">♙</span>
+          <span><strong>Contas</strong><small>Contas disponíveis</small></span>
+          <b>→</b>
+        </button>
+
+        <button class="category-card" data-category="gamepasses">
+          <span class="category-icon">◇</span>
+          <span><strong>Gamepasses</strong><small>Vantagens especiais</small></span>
+          <b>→</b>
+        </button>
+
+        <button class="category-card" data-category="itens">
+          <span class="category-icon">✧</span>
+          <span><strong>Itens</strong><small>Itens digitais</small></span>
+          <b>→</b>
+        </button>
+
+        <button class="category-card" data-category="robux">
+          <span class="category-icon">◈</span>
+          <span><strong>Robux</strong><small>Produtos Roblox</small></span>
+          <b>→</b>
+        </button>
       </div>
-      <div class="product-info">
-        <small>GAMEPASSES</small>
-        <h3>Gamepass Premium</h3>
-        <p>Descrição do produto disponível na loja.</p>
-        <div class="product-bottom">
-          <strong>Consultar preço</strong>
-          <button class="add-cart" data-name="Gamepass Premium">+</button>
+    </section>
+
+    <section class="products-section" id="catalogo">
+      <div class="section-top">
+        <div>
+          <span class="section-label">ESCOLHA SEU PRÓXIMO ITEM</span>
+          <h2>Produtos em destaque</h2>
+        </div>
+        <a href="#catalogo" class="view-all">Ver catálogo →</a>
+      </div>
+
+      <div class="catalog-toolbar">
+        <div class="filter-list">
+          <button class="filter-btn active" data-filter="todos">Todos</button>
+          <button class="filter-btn" data-filter="contas">Contas</button>
+          <button class="filter-btn" data-filter="gamepasses">Gamepasses</button>
+          <button class="filter-btn" data-filter="itens">Itens</button>
+          <button class="filter-btn" data-filter="robux">Robux</button>
+        </div>
+        <span class="result-count" id="resultCount">4 produtos</span>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+
+        <article class="product-card" data-category="contas" data-name="Conta Aventura">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?w=600" alt="Controle gamer">
+            <span class="product-tag">DESTAQUE</span>
+            <button class="favorite-btn" aria-label="Favoritar">♡</button>
+          </div>
+          <div class="product-details">
+            <span class="product-category">CONTAS</span>
+            <h3>Conta Aventura</h3>
+            <p>Conta digital demonstrativa.</p>
+            <div class="price-row">
+              <div><strong>R$ 29,90</strong><del>R$ 39,90</del></div>
+              <button class="add-button" data-name="Conta Aventura">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="gamepasses" data-name="Gamepass Premium">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=600" alt="Setup gamer">
+            <span class="product-tag popular">POPULAR</span>
+            <button class="favorite-btn" aria-label="Favoritar">♡</button>
+          </div>
+          <div class="product-details">
+            <span class="product-category">GAMEPASSES</span>
+            <h3>Gamepass Premium</h3>
+            <p>Vantagem especial demonstrativa.</p>
+            <div class="price-row">
+              <div><strong>R$ 19,90</strong><del>R$ 24,90</del></div>
+              <button class="add-button" data-name="Gamepass Premium">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="itens" data-name="Item Especial">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=600" alt="Controle de videogame">
+            <span class="product-tag new">NOVO</span>
+            <button class="favorite-btn" aria-label="Favoritar">♡</button>
+          </div>
+          <div class="product-details">
+            <span class="product-category">ITENS</span>
+            <h3>Item Especial</h3>
+            <p>Item digital demonstrativo.</p>
+            <div class="price-row">
+              <div><strong>R$ 9,90</strong><del>R$ 14,90</del></div>
+              <button class="add-button" data-name="Item Especial">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="robux" data-name="Pacote Robux">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=600" alt="Jogos digitais">
+            <span class="product-tag">OFERTA</span>
+            <button class="favorite-btn" aria-label="Favoritar">♡</button>
+          </div>
+          <div class="product-details">
+            <span class="product-category">ROBUX</span>
+            <h3>Pacote Robux</h3>
+            <p>Pacote demonstrativo de Robux.</p>
+            <div class="price-row">
+              <div><strong>R$ 15,00</strong><del>R$ 20,00</del></div>
+              <button class="add-button" data-name="Pacote Robux">+</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty-results" id="emptyResults">Nenhum produto encontrado.</div>
+      <p class="demo-notice">Os produtos, imagens e preços apresentados são exemplos ilustrativos.</p>
+    </section>
+
+    <section class="offer-banner" id="ofertas">
+      <div>
+        <span class="section-label">UM UNIVERSO DE NOVIDADES</span>
+        <h2>Descubra sua próxima <em>oferta.</em></h2>
+        <p>Acompanhe nossos lançamentos e novidades pelo Discord.</p>
+        <a href="https://discord.gg/27TUmUsZR" target="_blank" class="button-primary">Ver novidades →</a>
+      </div>
+      <div class="offer-decoration">☾</div>
+    </section>
+
+    <section class="reviews-section" id="avaliacoes">
+      <div class="section-top">
+        <div>
+          <span class="section-label">NOSSA COMUNIDADE</span>
+          <h2>O que dizem sobre nós</h2>
         </div>
       </div>
-    </article>
 
-    <article class="product reveal" data-category="itens">
-      <div class="product-image image-three">
-        <span class="tag">NOVO</span>
-        <b>✦</b>
+      <div class="review-grid">
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>“Espaço para avaliações reais dos clientes da Lunar Shop.”</p>
+          <strong>Cliente Lunar</strong>
+          <small>Avaliação demonstrativa</small>
+        </article>
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>“Compartilhe aqui sua experiência com nossos produtos e atendimento.”</p>
+          <strong>Cliente Lunar</strong>
+          <small>Avaliação demonstrativa</small>
+        </article>
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>“Este espaço será atualizado com depoimentos autorizados.”</p>
+          <strong>Cliente Lunar</strong>
+          <small>Avaliação demonstrativa</small>
+        </article>
       </div>
-      <div class="product-info">
-        <small>ITENS</small>
-        <h3>Item Especial</h3>
-        <p>Descrição do produto disponível na loja.</p>
-        <div class="product-bottom">
-          <strong>Consultar preço</strong>
-          <button class="add-cart" data-name="Item Especial">+</button>
-        </div>
+    </section>
+
+    <section class="support-banner">
+      <div>
+        <span class="section-label">PRECISA DE AJUDA?</span>
+        <h2>Estamos no <em>Discord.</em></h2>
+        <p>Entre na comunidade para falar com o atendimento.</p>
       </div>
-    </article>
+      <a href="https://discord.gg/27TUmUsZR" target="_blank" class="button-primary">Acessar Discord ↗</a>
+    </section>
 
-    <article class="product reveal" data-category="contas">
-      <div class="product-image image-four">
-        <b>☾</b>
+    <footer class="footer">
+      <div class="footer-brand">
+        <a href="#inicio" class="logo"><span class="logo-symbol">☾</span><span>LUNAR<small>SHOP</small></span></a>
+        <p>Seu universo gamer em um só lugar.</p>
       </div>
-      <div class="product-info">
-        <small>CONTAS</small>
-        <h3>Conta Lendária</h3>
-        <p>Descrição do produto disponível na loja.</p>
-        <div class="product-bottom">
-          <strong>Consultar preço</strong>
-          <button class="add-cart" data-name="Conta Lendária">+</button>
-        </div>
+      <div>
+        <strong>NAVEGAÇÃO</strong>
+        <a href="#inicio">Início</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#ofertas">Ofertas</a>
       </div>
-    </article>
+      <div>
+        <strong>COMUNIDADE</strong>
+        <a href="https://discord.gg/27TUmUsZR" target="_blank">Discord</a>
+        <a href="#avaliacoes">Avaliações</a>
+      </div>
+      <div class="copyright">© <span id="year"></span> Lunar Shop. Todos os direitos reservados.</div>
+    </footer>
 
-  </div>
-  <p class="disclaimer">Produtos demonstrativos. Substitua pelos produtos e preços reais antes de divulgar.</p>
-</section>
+  </main>
+</div>
 
-<section class="feature">
-  <div class="feature-icon">✧</div>
-  <div>
-    <span class="eyebrow">POR QUE ESCOLHER A LUNAR?</span>
-    <h2>Uma experiência <em>diferente.</em></h2>
-    <p>Um espaço organizado para descobrir produtos, acompanhar novidades e receber atendimento.</p>
-  </div>
-  <div class="feature-list">
-    <p>✦ Catálogo organizado</p>
-    <p>✦ Atendimento dedicado</p>
-    <p>✦ Comunidade ativa</p>
-  </div>
-</section>
-
-<section class="community section" id="avaliacoes">
-  <div class="community-card">
-    <span class="eyebrow">NOSSA COMUNIDADE</span>
-    <h2>Faça parte do universo <em>Lunar.</em></h2>
-    <p>Entre no nosso Discord para acompanhar novidades, consultar produtos e falar com o suporte.</p>
-    <a class="primary" href="https://discord.gg/27TUmUsZR" target="_blank">Entrar no Discord ↗</a>
-  </div>
-
-  <div class="faq">
-    <span class="eyebrow">CENTRAL DE AJUDA</span>
-    <h2>Perguntas <em>frequentes</em></h2>
-
-    <details>
-      <summary>Como comprar um produto?</summary>
-      <p>Entre no Discord e abra um atendimento para consultar disponibilidade e valores.</p>
-    </details>
-
-    <details>
-      <summary>Como funciona o suporte?</summary>
-      <p>Nosso atendimento é realizado pelos canais disponíveis no servidor.</p>
-    </details>
-
-    <details>
-      <summary>Como acompanho as novidades?</summary>
-      <p>Acompanhe nossos anúncios e comunicados no Discord.</p>
-    </details>
-  </div>
-</section>
-
-</main>
-
-<footer>
-  <a href="#inicio" class="logo">☾ LUNAR<span>SHOP</span></a>
-  <p>Seu universo gamer em um só lugar.</p>
-  <small>© <span id="year"></span> Lunar Shop. Todos os direitos reservados.</small>
-</footer>
-
-<div class="backdrop" id="backdrop"></div>
+<div class="overlay" id="overlay"></div>
 
 <aside class="cart-drawer" id="cartDrawer">
-  <div class="cart-header">
+  <div class="drawer-header">
     <h3>Meu carrinho <span id="drawerCount">0</span></h3>
-    <button id="cartClose">✕</button>
+    <button id="closeCart">✕</button>
   </div>
-
-  <div id="cartItems" class="cart-items">
-    <p class="empty">☾<br>Seu carrinho está vazio.</p>
+  <div class="drawer-items" id="cartItems">
+    <p class="drawer-empty">☾<br>Seu carrinho está vazio.</p>
   </div>
-
-  <div class="cart-footer">
-    <p>Consulte os produtos pelo nosso Discord.</p>
-    <a href="https://discord.gg/27TUmUsZR" target="_blank" class="primary">Consultar no Discord ↗</a>
+  <div class="drawer-footer">
+    <p>Consulte disponibilidade e finalize seu atendimento pelo Discord.</p>
+    <a href="https://discord.gg/27TUmUsZR" target="_blank" class="button-primary">Continuar pelo Discord ↗</a>
   </div>
 </aside>
+
+<div class="toast" id="toast"></div>
 
 <script src="script.js"></script>
 </body>
