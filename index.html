@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d18">
+  <meta name="description" content="Lunar Shop — sua loja de itens digitais para jogos.">
+  <title>Lunar Shop | Loja digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Lunar Shop - início">
+      <span class="brand-mark">☾</span><span>LUNAR<span class="brand-light">SHOP</span></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#inicio">Início</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#suporte">Suporte</a>
+    </nav>
+    <a class="nav-cta" href="https://discord.gg/27TUmUsZR" target="_blank" rel="noopener">Acessar Discord <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="status-dot"></span> SUA LOJA DIGITAL</div>
+        <h1>O universo dos seus jogos, <span>em um só lugar.</span></h1>
+        <p>Encontre itens digitais, acompanhe novidades e receba atendimento em um espaço feito para a comunidade gamer.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#catalogo">Explorar catálogo <span>→</span></a>
+          <a class="button button-quiet" href="https://discord.gg/27TUmUsZR" target="_blank" rel="noopener">Conhecer a comunidade</a>
+        </div>
+        <div class="hero-note"><span>✦</span> Atendimento organizado pelo nosso Discord</div>
+      </div>
+      <div class="hero-orbit" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="moon">☾</div><span class="orbit-star star-one">✦</span><span class="orbit-star star-two">✧</span>
+      </div>
+    </section>
+
+    <section class="section catalog-section" id="catalogo">
+      <div class="section-heading">
+        <div><div class="eyebrow">ESCOLHA O SEU PRÓXIMO ITEM</div><h2>Catálogo em destaque</h2></div>
+        <span class="section-caption">Novidades da Lunar Shop</span>
+      </div>
+      <div class="notice"><span>ⓘ</span> Catálogo demonstrativo: os itens e valores abaixo são exemplos. Confirme disponibilidade e preço no Discord antes de comprar.</div>
+      <div class="products" id="products">
+        <article class="product-card">
+          <div class="product-art art-purple"><span>R$</span><i>✦</i></div>
+          <div class="product-info"><span class="product-category">ROBLOX</span><h3>Robux</h3><p>Adicione Robux à sua conta seguindo as orientações de atendimento.</p><div class="product-bottom"><strong>Consultar preço</strong><a href="https://discord.gg/27TUmUsZR" target="_blank" rel="noopener" aria-label="Consultar Robux no Discord">↗</a></div></div>
+        </article>
+        <article class="product-card">
+          <div class="product-art art-blue"><span>GAME</span><i>◇</i></div>
+          <div class="product-info"><span class="product-category">GAMES</span><h3>Itens digitais</h3><p>Confira os itens disponíveis e as novidades da loja.</p><div class="product-bottom"><strong>Consultar catálogo</strong><a href="https://discord.gg/27TUmUsZR" target="_blank" rel="noopener" aria-label="Consultar itens no Discord">↗</a></div></div>
+        </article>
+        <article class="product-card">
+          <div class="product-art art-pink"><span>✧</span><i>☾</i></div>
+          <div class="product-info"><span class="product-category">NOVIDADES</span><h3>Ofertas especiais</h3><p>Acompanhe anúncios, eventos e oportunidades da comunidade.</p><div class="product-bottom"><strong>Ver novidades</strong><a href="https://discord.gg/27TUmUsZR" target="_blank" rel="noopener" aria-label="Ver novidades no Discord">↗</a></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-section" id="sobre">
+      <div class="about-symbol">☾</div>
+      <div class="about-copy"><div class="eyebrow">SOBRE A LUNAR SHOP</div><h2>Uma experiência simples. Uma comunidade mais próxima.</h2><p>A Lunar Shop reúne catálogo, novidades e atendimento em um só ambiente. Nosso objetivo é deixar cada etapa mais clara, organizada e prática para você.</p></div>
+      <div class="about-points"><div><b>01</b><span>Catálogo organizado</span></div><div><b>02</b><span>Atendimento por tickets</span></div><div><b>03</b><span>Novidades da comunidade</span></div></div>
+    </section>
+
+    <section class="support-section" id="suporte">
+      <div class="support-card"><div><div class="eyebrow">PRECISA DE AJUDA?</div><h2>Estamos no Discord.</h2><p>Entre na comunidade para consultar produtos, tirar dúvidas ou abrir um atendimento.</p></div><a class="button button-primary" href="https://discord.gg/27TUmUsZR" target="_blank" rel="noopener">Ir para o atendimento <span>↗</span></a></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#inicio"><span class="brand-mark">☾</span><span>LUNAR<span class="brand-light">SHOP</span></span></a><span>© <span id="year"></span> Lunar Shop. Todos os direitos reservados.</span><a href="#inicio" class="back-top">Voltar ao topo ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
